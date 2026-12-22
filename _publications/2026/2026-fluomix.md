@@ -7,7 +7,7 @@ pub:            "The IEEE/CVF Conference on Computer Vision and Pattern Recognit
 # pub_post:       'Under review.'
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Highlight</span>'
 pub_date:       "2026"
-semantic_scholar_id: 1b7c8ad305e68709dc94fddd3bc5b1b2e11f31f9  # use this to retrieve citation count
+# semantic_scholar_id: 1b7c8ad305e68709dc94fddd3bc5b1b2e11f31f9  # use this to retrieve citation count
 abstract: >-
   Introducing FluoCLIP, the first foundation for stain-aware focus quality assessment in fluorescence microscopy. By integrating biological staining characteristics into a CLIP-based ranking model, this framework overcomes the limitations of stain-agnostic models to provide accurate, generalized focus evaluation across multiple tissues and dyes.
 cover:          /assets/images/covers/fluoclip.jpg
