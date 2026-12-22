@@ -3,31 +3,29 @@ secondary_name: ""
 navbar_name: "Jiwon"
 
 positions:
-- name: 석사과정
-- name: 이화여자대학교
+  - name: AI Scientist Intern
+  - name: LG AI연구원
   # logo: /assets/images/badges/MIT_Social_circle.png  # Logo is optional
 
 
 email: "jiwon105020@gmail.com"
-# cv_link: link-to-your-cv-file
+cv_link: /assets/files/CV.pdf
 gscholar: vKYznVcAAAAJ  # This is an example, replace it with your own Google Scholar ID
 github: JiWon0502
 # twitter: your_twitter_id  # Do not include the '@' symbol
 # wechat_qrcode: /assets/images/etc/wechat.jpg
 # wechat_prompt: >-
 #   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
-# linkedin: your-linked-in-id
-# orcid: 0000-0000-0000-0000
+linkedin: jiwonyoon152
+orcid: 0009-0000-8874-7632
 
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    이화여자대학교 <a href="http://cvl.ewha.ac.kr" target="_blank">CVlab</a> 소속 석사과정 대학원생입니다.
+    현재 LG AI연구원 Bio Intelligence Lab에서 인턴으로 근무하고 있습니다. 이화여자대학교에서 컴퓨터공학 학사 및 인공지능융합 석사 학위를 취득했습니다.
   </p>
   <p>
-    데이터 분석 기반의 문제 재정의(Problem Formulation) 및 솔루션 설계<br/>
-    정교한 가설 검증 및 고효율 시스템 최적화<br/>
-    집요한 트러블슈팅을 통한 시스템 신뢰성 확보 및 전략적 협업
+  주요 연구 관심 분야는 Foundation Models, Representation Learning, Multimodal AI입니다. 현재는 Transcriptomics와 Computational Pathology를 중심으로 바이오메디컬 분야의 파운데이션 모델 개발 및 체계적인 성능 평가를 연구하고 있습니다. 이전에는 형광 현미경 이미지를 위한 VLM 학습과 Open-Vocabulary Action Recognition을 연구했습니다.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -35,35 +33,39 @@ portrait_url: /assets/images/photos/portrait.jpg
   # Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
 education:
-- name: 이화여자대학교
-  logo: /assets/images/badges/symbol-mark.png
-  position: >- 
-    AI융합전공 석사과정<br/>
-  date: Sep. 2024 - Present
-- name: 이화여자대학교
-  logo: /assets/images/badges/symbol-mark.png
-  position: >- 
-    컴퓨터공학전공 학사과정<br/>
-  date: Mar. 2020 - Aug. 2024
+  - name: 이화여자대학교
+    logo: /assets/images/badges/symbol-mark.png
+    position: >-
+      AI융합전공 석사<br/>
+      GPA: 4.26/4.3
+    date: Sep. 2024 - Aug. 2026
 
-# experience:
-# - name: Peking University
-#   logo: /assets/images/badges/PKU_red.png
-#   position: Research Intern
-#   date: Sep. 2019 - Jul. 2021
+  - name: 이화여자대학교
+    logo: /assets/images/badges/symbol-mark.png
+    position: >-
+      컴퓨터공학전공 학사<br/>
+      최우등 졸업 (Summa Cum Laude)
+    date: Mar. 2020 - Aug. 2024
+
+experience:
+  - name: LG AI연구원
+    position: >-
+      AI Scientist Intern<br/>
+      Bio Intelligence Lab
+    date: Jun. 2026 - Present
 
 awards:
-- name: 전공리더십 장학금
-  date: 2020
-- name: 성적 우수 1 장학금 
-  date: 2021
-- name: 전공리더십 장학금
-  date: 2021
-- name: SVSWTIP 우수상
-  date: 2021
-- name: Dean's List @UFV
-  date: 2022
-- name: 성적 우수 1 장학금  
-  date: 2024
-- name: 대학생논문경진대회 동상
-  date: 2024
+  - name: 대학생논문경진대회 동상
+    date: 2024
+  - name: 성적우수 1 장학금
+    date: 2024
+  - name: Dean's List, University of the Fraser Valley
+    date: 2022
+  - name: SVSWTIP 우수상
+    date: 2021
+  - name: 성적우수 1 장학금
+    date: 2021
+  - name: 전공리더십 장학금
+    date: 2021
+  - name: 전공리더십 장학금
+    date: 2020
