@@ -23,5 +23,5 @@ authors:
 links:
   Page: https://fluoclip.github.io
   Code: https://github.com/FluoCLIP/FluoCLIP
-  Paper: [https://arxiv.org/abs/2602.23791](https://openaccess.thecvf.com/content/CVPR2026/papers/Park_FluoCLIP_Stain-Aware_Focus_Quality_Assessment_in_Fluorescence_Microscopy_CVPR_2026_paper.pdf)
+  Paper: https://arxiv.org/abs/2602.23791
 ---

@@ -1,6 +1,6 @@
 primary_name: "윤지원"
 secondary_name: ""
-navbar_name: "Jiwon"
+navbar_name: "Jiwon Yoon"
 
 positions:
   - name: AI Scientist Intern
@@ -22,10 +22,10 @@ orcid: 0009-0000-8874-7632
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    현재 LG AI연구원 Bio Intelligence Lab에서 인턴으로 근무하고 있습니다. 이화여자대학교에서 컴퓨터공학 학사 및 인공지능융합 석사 학위를 취득했습니다.
+    현재 LG AI연구원 Bio Intelligence Lab에서 인턴으로 근무하고 있습니다.<br/> 이화여자대학교에서 컴퓨터공학 학사 및 인공지능융합 석사 학위를 취득했습니다.
   </p>
   <p>
-  주요 연구 관심 분야는 Foundation Models, Representation Learning, Multimodal AI입니다. 현재는 Transcriptomics와 Computational Pathology를 중심으로 바이오메디컬 분야의 파운데이션 모델 개발 및 체계적인 성능 평가를 연구하고 있습니다. 이전에는 형광 현미경 이미지를 위한 VLM 학습과 Open-Vocabulary Action Recognition을 연구했습니다.
+  주요 연구 관심 분야는 Foundation Models, Representation Learning, Multimodal AI입니다. <br/>현재는 Transcriptomics와 Computational Pathology를 중심으로 바이오메디컬 분야의 파운데이션 모델 개발 및 체계적인 성능 평가를 연구하고 있습니다. <br/> 이전에는 형광 현미경 이미지를 위한 VLM 학습과 Open-Vocabulary Action Recognition을 연구했습니다.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg

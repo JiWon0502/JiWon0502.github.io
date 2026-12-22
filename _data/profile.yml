@@ -22,10 +22,12 @@ orcid: 0009-0000-8874-7632
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am currently an AI Scientist Intern at the Bio Intelligence Lab, <a href="https://www.lgresearch.ai/" target="_blank">LG AI Research</a>. I received my M.S. in AI Convergence and B.S. in Computer Science and Engineering from Ewha Womans University.
+    I am currently an AI Scientist Intern at the Bio Intelligence Lab, <a href="https://www.lgresearch.ai/" target="_blank">LG AI Research</a>. <br/>I received my M.S. in AI Convergence and B.S. in Computer Science and Engineering from Ewha Womans University.
   </p>
   <p>
-    My research interests lie in foundation models, representation learning, and multimodal AI, with a particular focus on biomedical applications. My current research focuses on developing and systematically evaluating foundation models for transcriptomics and computational pathology. Previously, I worked on vision-language learning for fluorescence microscopy and open-vocabulary action recognition.
+  My research interests include foundation models, representation learning, and multimodal AI, particularly in biomedical applications. <br/>
+  I am currently working on the development and systematic evaluation of foundation models for transcriptomics and computational pathology. <br/>
+  My previous research explored vision-language learning for fluorescence microscopy and open-vocabulary action recognition.  
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg

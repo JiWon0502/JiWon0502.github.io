@@ -5,6 +5,12 @@ selected: true
 
 pub: "Advanced Science"
 pub_date: "2026"
+cover:          /assets/images/covers/pandora.jpg
+
+abstract: >-
+  We introduce Pandora, a foundation model for bulk transcriptomics
+  designed to learn transferable gene expression representations
+  for downstream biomedical prediction and gene-level interpretation.
 
 authors:
   - "Jong Hyun Kim*"
